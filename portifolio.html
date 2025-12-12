@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Зайнитдинов — Профессиональный разработчик</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0a0e17;
+      --card:#0f1521;
+      --text:#e2e8f0;
+      --muted:#94a3b8;
+      --accent:#00d4ff;
+      --accent2:#ff00aa;
+      --border:rgba(0,212,255,0.15);
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:'Inter',sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.7;
+      background-image:radial-gradient(circle at top right,rgba(0,212,255,0.06) 0%,transparent 50%),
+                       radial-gradient(circle at bottom left,rgba(255,0,170,0.05) 0%,transparent 50%);
+    }
+    .container{max-width:1180px;margin:40px auto;padding:0 24px}
+    header{display:flex;gap:28px;align-items:center;margin-bottom:40px;flex-wrap:wrap}
+    .avatar{
+      width:140px;height:140px;border-radius:20px;
+      background:linear-gradient(135deg,var(--accent),var(--accent2));
+      display:flex;align-items:center;justify-content:center;
+      font-size:48px;font-weight:900;color:#000;
+      box-shadow:0 0 40px rgba(0,212,255,0.4);
+    }
+    h1{font-size:38px;font-weight:900;margin:0;letter-spacing:-1px}
+    .subtitle{font-size:18px;color:var(--muted);margin-top:8px;max-width:680px}
+    
+    .grid{display:grid;grid-template-columns:1fr 380px;gap:36px;margin-top:40px}
+    .card{
+      background:var(--card);padding:28px;border-radius:16px;
+      border:1px solid var(--border);backdrop-filter:blur(10px);
+      box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    }
+    .section-title{
+      font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;
+      color:var(--accent);margin-bottom:16px;position:relative;padding-left:20px;
+    }
+    .section-title::before{
+      content:'';position:absolute;left:0;top:50%;width:12px;height:2px;
+      background:var(--accent);transform:translateY(-50%);
+    }
+    
+    .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0}
+    .fact{background:rgba(0,212,255,0.06);padding:16px;border-radius:12px;text-align:center;border:1px solid var(--border)}
+    .fact b{display:block;font-size:28px;font-weight:900;color:var(--accent);margin-bottom:4px}
+    
+    ul.skills{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0;list-style:none}
+    ul.skills li{
+      background:rgba(0,212,255,0.08);padding:8px 14px;border-radius:10px;
+      font-size:13px;border:1px solid var(--border);color:var(--text)
+    }
+    
+    .project{margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid var(--border)}
+    .project:last-child{border:none;padding-bottom:0;margin-bottom:0}
+    .project h3{font-size:20px;margin:0 0 6px 0;color:var(--text)}
+    .project .date{color:var(--muted);font-size:13px;margin-bottom:8px}
+    
+    .cta{
+      display:inline-block;background:linear-gradient(90deg,var(--accent),var(--accent2));
+      color:#000;font-weight:700;padding:14px 28px;border-radius:12px;text-decoration:none;
+      font-size:16px;margin-top:12px;box-shadow:0 0 30px rgba(0,212,255,0.4);
+      transition:all 0.3s;
+    }
+    .cta:hover{transform:translateY(-3px);box-shadow:0 15px 40px rgba(0,212,255,0.5)}
+    
+    a.inline{color:var(--accent);text-decoration:none;font-weight:600}
+    a.inline:hover{text-decoration:underline}
+    
+    footer{margin-top:60px;padding:30px 0;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid var(--border)}
+    
+    @media(max-width:960px){
+      .grid{grid-template-columns:1fr}
+      header{flex-direction:column;text-align:center}
+      .avatar{width:110px;height:110px;font-size:36px}
+      h1{font-size:32px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+  <div class="avatar" style="background-image:url('https://content-cdn.codefinity.com/files/2ffe71dc-1968-4a67-bc6a-d29c42667ac1_7a5ed2f9fe8a4d4ea10cf5b0bee0b88a.webp?w=3840&q=75');background-size:cover;background-position:center;"></div>
+  <div>
+    <h1>Зайнитдинов</h1>
+    <div class="subtitle">Профессиональный Full-Stack разработчик • Telegram-боты • Веб-приложения • Автоматизация • Python & JavaScript</div>
+  </div>
+</header>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <h2 class="section-title">О себе</h2>
+          <p>Я в программировании с <strong>2020 года</strong> — это больше 5 лет реального боевого опыта. Создавал высоконагруженные Telegram-боты, полноценные веб-приложения, парсеры, системы автоматизации и нейросетевые решения. Работаю быстро, качественно и без лишних слов.</p>
+          
+          <div class="facts">
+            <div class="fact"><b>5+</b><span class="muted">лет в разработке</span></div>
+            <div class="fact"><b>1000+</b><span class="muted">реализованных задач</span></div>
+            <div class="fact"><b>24/7</b><span class="muted">на связи</span></div>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:24px">
+          <h2 class="section-title">Ключевые проекты</h2>
+          
+          <div class="project">
+            <h3>Высоконагруженные Telegram-боты</h3>
+            <div class="date">2024—2025 • Python, Aiogram/Prologue, PostgreSQL</div>
+            <p>Платёжные системы, CRM-боты, игровые боты, боты-магазины с админ-панелями. Некоторые обслуживают десятки тысяч пользователей ежедневно.</p>
+          </div>
+          
+          <div class="project">
+            <h3>Корпоративные веб-приложения и личные кабинеты</h3>
+            <div class="date">2022—2025 • React, Vue, FastAPI, Django</div>
+            <p>Системы управления заказами, аналитики продаж, личные кабинеты клиентов. Полный цикл — от дизайна до деплоя на Vercel/Render.</p>
+          </div>
+
+          <div class="project">
+            <h3>Парсеры и автоматизация бизнес-процессов</h3>
+            <div class="date">2020—2025 • Python, Selenium, Playwright, API</div>
+            <p>Сбор данных с маркетплейсов, автопостинг, интеграции с 1С, Google Sheets, CRM. Экономия сотен часов ручного труда.</p>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:24px">
+          <h2 class="section-title">Что я делаю лучше всего</h2>
+          <ul style="padding-left:20px;font-size:16px">
+            <li>Telegram-боты любой сложности (включая платежи и админки)</li>
+            <li>Веб-приложения и личные кабинеты (React + FastAPI/Django)</li>
+            <li>Парсинг и автоматизация (Selenium, Playwright, API)</li>
+            <li>Быстрый деплой (Vercel, Render, Railway, Docker)</li>
+            <li>Интеграции с платежными системами, CRM, Google сервисы</li>
+            <li>Чистый, поддерживаемый код и документация</li>
+          </ul>
+        </section>
+      </main>
+
+      <aside>
+        <div class="card">
+          <h3 class="section-title">Контакты</h3>
+          <p style="margin:12px 0 16px 0">Пишите в любое время — отвечаю мгновенно.</p>
+          <p><b>Telegram:</b> <a class="inline" href="https://t.me/zaynitd_1nov">@zaynitd_1nov</a></p>
+          <p><b>Телефон:</b> <a class="inline" href="tel:+998912543280">+998 91 254 32 80</a></p>
+          <p><b>Email:</b> <a class="inline" href="mailto:shbxxnshbxxnxbbxxb@gmail.com">shbxxnshbxxnxbbxxb@gmail.com</a></p>
+          <a href="https://t.me/zaynitd_1nov" class="cta">Написать прямо сейчас</a>
+        </div>
+
+        <div class="card" style="margin-top:20px">
+          <h3 class="section-title">Технологии</h3>
+          <ul class="skills">
+            <li>Python</li>
+            <li>JavaScript / TypeScript</li>
+            <li>Telegram Bot API</li>
+            <li>React / Vue</li>
+            <li>FastAPI / Django</li>
+            <li>PostgreSQL</li>
+            <li>HTML & CSS</li>
+            <li>Vercel / Docker</li>
+            <li>Git</li>
+            <li>AI & Neural Networks</li>
+          </ul>
+        </div>
+
+        
+
+    <footer>
+      © Зайнитдинов • 2020—2025 • Все права защищены<br>
+      <span style="color:var(--muted)">Готов к новым вызовам. Пишите — обсудим ваш проект за 10 минут.</span>
+    </footer>
+  </div>
+</body>
+</html>
